@@ -205,6 +205,9 @@ function ChatShell(props: {
               </ComposerPrimitive.Send>
             )}
           </ComposerPrimitive.Root>
+          <a className="icp-link" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">
+            京ICP备2026005464号-2
+          </a>
         </div>
       </footer>
     </div>
