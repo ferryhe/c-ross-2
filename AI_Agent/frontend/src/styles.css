@@ -318,6 +318,14 @@ a {
   margin: 0 auto;
 }
 
+.icp-link {
+  display: block;
+  width: fit-content;
+  margin: 8px auto 0;
+  color: #52697c;
+  font-size: 0.75rem;
+}
+
 .composer-shell__utility {
   display: flex;
   justify-content: space-between;
