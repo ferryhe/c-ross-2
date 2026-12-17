@@ -52,7 +52,7 @@ Use the PR base branch as the diff base. For the standard workflow in this repo,
 
 ```bash
 git fetch origin main
-codex -c 'model="gpt-5.5"' review --base origin/main
+codex -c 'model="gpt-6-luna"' review --base origin/main
 ```
 
 If a task explicitly uses another PR base, replace `origin/main` with that reviewed base ref. Evaluate Codex findings the same way as remote review comments: accept only technically correct, in-scope findings; make the necessary fixes; rerun the focused/full verification plus this gate; then commit, push, and create or update the PR. If Codex CLI cannot run because of authentication or tooling, record the blocker explicitly in the final report before proceeding.
